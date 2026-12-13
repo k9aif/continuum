@@ -8,6 +8,18 @@ live, API-first infrastructure rather than static documentation.
 k9x Continuum is part of the [K9-AIF ecosystem](https://github.com/k9aif/k9x-ecosystem),
 built on the [K9-AIF framework](https://github.com/k9aif/k9-aif-framework).
 
+## Release status (1.3.0)
+
+1.3.0 is the first stable release; earlier releases (1.0 to 1.2) were labelled Beta. Stable means:
+
+- **The API is stable on 1.x.** Endpoints and fields change only by addition; a breaking change needs 2.0.
+- **Publishing stays gated.** Server-side verification of every submission always runs (no off switch), and an
+  approval over findings always needs a written justification, recorded in the audit log.
+- **Stable covers what is built.** Items still planned (promotion scopes, catalog lookup at run time) arrive as new
+  features in minor versions.
+
+No behaviour changed from 1.2.1 to 1.3.0: the release marks the end of Beta.
+
 ## What it does
 
 - **Catalogs** ABBs (framework-level contracts) and SBBs (concrete
